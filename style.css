@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+.header {
+    background-color: #a3e2f5;
+    color: rgb(30, 76, 102);
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    left: 0;
+    top: 0;
+    box-sizing: border-box;
+}
+
+.header .location {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 0.9em;
+}
+
+.nav a {
+    color: rgb(12, 12, 12);
+    text-decoration: none;
+    margin-right: 10px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: #ffcc00;
+}
+
+.block1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 30px; /* Расстояние между колонками */
+    align-items: start; /* Выравнивание по верхнему краю */
+    padding: 100px 10% 40px 10%;
+    background-color: rgb(221, 243, 236);
+}
+
+.block1 .left img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.block2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px; 
+    align-items: start;
+    font-size: large;
+
+}
+
+.block2 .child_text {
+    /*Текст во второй столбец (справа)*/
+    grid-column: 2 / 3; 
+}
+
+.block2 .child_foto {
+    /*Фото в первый столбец (слева)*/
+    grid-column: 1 / 2;
+}
+
+.block3 {
+    position: relative;
+    text-align: center;
+    color: white;
+    padding: 60px 10%;
+    overflow: hidden;
+}
+
+.block3 img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.5); 
+    z-index: 1;
+}
+
+.block3 p {
+    position: relative;
+    z-index: 2;
+    font-size: 1.4em;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+#prices {
+    padding: 60px 10%;
+    background-color: #e6f7ff;
+    text-align: center;
+}
+
+#prices h2 {
+    font-size: 2.5em;
+    color: #1e4c66;
+    margin-bottom: 20px;
+}
+
+.prices {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 20px auto;
+    max-width: 1000px;
+}
+
+.prices img {
+    flex: 1 1 45%; /*Гибкие размеры: минимум 45% ширины*/
+    max-width: 53%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.prices img:hover {
+    transform: scale(1.02);
+}
+
+/*Стили для текста под изображениями*/
+#prices p {
+    font-size: 20px;
+    color: #333;
+    max-width: 800px;
+    margin: 40px auto 0 auto;
+    padding: 15px;
+    background-color: #c0ddf7;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/*Стилизация списков*/
+ul {
+    list-style: none;
+    padding: 0;
+}
+ul li {
+    margin-bottom: 8px;
+    padding-left: 0;
+}
+
+.block4 {
+    padding: 60px;
+    background-color: #f8f8f8;
+    text-align: center;
+}
+
+.block4 h2 {
+    font-size: 2.5em;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.block4 p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.gallery img:hover {
+    transform: translateY(-5px) scale(1.02); /* Немного приподнимаем и увеличиваем при наведении */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer */
+#footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 10%;
+    text-align:left;
+    font-size: 0.9em;
+}
+
+#footer h3 {
+    color: #ffcc00;
+}
